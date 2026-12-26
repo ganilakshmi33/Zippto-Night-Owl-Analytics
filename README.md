@@ -1,4 +1,4 @@
-﻿# Zippto Night Owl Launch â€“ Business \& Data Analytics
+# Zippto Night Owl Launch – Business & Data Analytics
 
 
 
@@ -16,15 +16,15 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 **Project Details**
 
-- **Business:** Zippto â€“ 10-Minute Grocery Delivery
+- **Business:** Zippto – 10-Minute Grocery Delivery
 
 - **Launch Date:** 28 September 2026
 
 - **Analysis Period:** 16 Weeks
 
-- **Night Hours:** 12:00 AM â€“ 4:00 AM IST
+- **Night Hours:** 12:00 AM – 4:00 AM IST
 
-- **Project Type:** Business Analytics \& Data Analysis
+- **Project Type:** Business Analytics & Data Analysis
 
 
 
@@ -76,11 +76,11 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 |---|---:|---:|
 
-| Average Order Value | â‚¹575.30 | â‚¹475.08 |
+| Average Order Value | ₹575.30 | ₹475.08 |
 
 | On-time Delivery Rate | 66.58% | 80.31% |
 
-| Contribution Margin per Order | â‚¹97.17 | -â‚¹21.52 |
+| Contribution Margin per Order | ₹97.17 | -₹21.52 |
 
 
 
@@ -96,13 +96,13 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 |---|---:|
 
-| Bengaluru | -â‚¹1.77 |
+| Bengaluru | -₹1.77 |
 
-| Mumbai | -â‚¹9.41 |
+| Mumbai | -₹9.41 |
 
-| Gurugram | -â‚¹50.65 |
+| Gurugram | -₹50.65 |
 
-| Hyderabad | -â‚¹52.14 |
+| Hyderabad | -₹52.14 |
 
 
 
@@ -150,7 +150,7 @@ Key results:
 
 - Conversion rate and average order value did not show statistically significant improvements.
 
-- Average contribution margin per customer decreased by approximately **â‚¹19.17** in the treatment group compared with the control group.
+- Average contribution margin per customer decreased by approximately **₹19.17** in the treatment group compared with the control group.
 
 
 
@@ -170,7 +170,7 @@ Contribution margin measures the amount remaining after deducting the relevant o
 
 
 
-Net Revenue = 22% Ã— (GMV âˆ’ Discount) + Delivery Fee
+Net Revenue = 22% × (GMV − Discount) + Delivery Fee
 
 
 
@@ -178,7 +178,7 @@ Net Revenue = 22% Ã— (GMV âˆ’ Discount) + Delivery Fee
 
 
 
-Contribution Margin = Net Revenue âˆ’ Rider Cost âˆ’ Packaging Cost âˆ’ Store Cost
+Contribution Margin = Net Revenue − Rider Cost − Packaging Cost − Store Cost
 
 
 
@@ -186,9 +186,9 @@ Contribution Margin = Net Revenue âˆ’ Rider Cost âˆ’ Packaging Cost âˆ
 
 
 
-- Packaging cost: â‚¹7 per order.
+- Packaging cost: ₹7 per order.
 
-- Night-enabled store cost: â‚¹2,300 per store per night.
+- Night-enabled store cost: ₹2,300 per store per night.
 
 - Rider cost varies by hour.
 
@@ -284,65 +284,65 @@ Zippto
 
 ```text
 
-Zippto\_Analysis/
+Zippto_Analysis/
 
-â”œâ”€â”€ app.py
+├── app.py
 
-â”œâ”€â”€ create\_cfo\_pdf.py
+├── create_cfo_pdf.py
 
-â”œâ”€â”€ README.md
+├── README.md
 
-â”œâ”€â”€ requirements.txt
+├── requirements.txt
 
-â”œâ”€â”€ .gitignore
+├── .gitignore
 
-â”œâ”€â”€ data/
+├── data/
 
-â”‚   â”œâ”€â”€ raw/
+│   ├── raw/
 
-â”‚   â””â”€â”€ processed/
+│   └── processed/
 
-â”œâ”€â”€ notebooks/
+├── notebooks/
 
-â”‚   â”œâ”€â”€ day1\_validation.py
+│   ├── day1_validation.py
 
-â”‚   â”œâ”€â”€ day3\_validation.py
+│   ├── day3_validation.py
 
-â”‚   â”œâ”€â”€ day4\_cost\_inspection.py
+│   ├── day4_cost_inspection.py
 
-â”‚   â”œâ”€â”€ day4\_validation.py
+│   ├── day4_validation.py
 
-â”‚   â”œâ”€â”€ day5\_experiment\_analysis.py
+│   ├── day5_experiment_analysis.py
 
-â”‚   â”œâ”€â”€ day6\_dashboard\_validation.py
+│   ├── day6_dashboard_validation.py
 
-â”‚   â”œâ”€â”€ duplicate\_check.py
+│   ├── duplicate_check.py
 
-â”‚   â”œâ”€â”€ eda\_overview.py
+│   ├── eda_overview.py
 
-â”‚   â”œâ”€â”€ final\_validation.py
+│   ├── final_validation.py
 
-â”‚   â”œâ”€â”€ orders\_inspection.py
+│   ├── orders_inspection.py
 
-â”‚   â””â”€â”€ timestamp\_cleaning.py
+│   └── timestamp_cleaning.py
 
-â””â”€â”€ reports/
+└── reports/
 
-&#x20;   â”œâ”€â”€ day1\_dataset\_understanding.md
+&#x20;   ├── day1_dataset_understanding.md
 
-&#x20;   â”œâ”€â”€ day2\_data\_cleaning.md
+&#x20;   ├── day2_data_cleaning.md
 
-&#x20;   â”œâ”€â”€ day3\_business\_analysis.md
+&#x20;   ├── day3_business_analysis.md
 
-&#x20;   â”œâ”€â”€ day4\_unit\_economics.md
+&#x20;   ├── day4_unit_economics.md
 
-&#x20;   â”œâ”€â”€ day5\_experiment\_analysis.md
+&#x20;   ├── day5_experiment_analysis.md
 
-&#x20;   â”œâ”€â”€ day6\_dashboard\_validation.md
+&#x20;   ├── day6_dashboard_validation.md
 
-&#x20;   â”œâ”€â”€ final\_cfo\_recommendation.md
+&#x20;   ├── final_cfo_recommendation.md
 
-&#x20;   â””â”€â”€ final\_cfo\_recommendation.pdf
+&#x20;   └── final_cfo_recommendation.pdf
 
 ```
 
