@@ -42,3 +42,5 @@ notebooks/day
 
 # Old dashboard implementation
 data/app.py
+
+.venv_test/
