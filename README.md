@@ -280,3 +280,197 @@ The project includes an interactive dashboard developed using Streamlit.
 
 Zippto
 
+
+
+```text
+
+Zippto\_Analysis/
+
+├── app.py
+
+├── create\_cfo\_pdf.py
+
+├── README.md
+
+├── requirements.txt
+
+├── .gitignore
+
+├── data/
+
+│   ├── raw/
+
+│   └── processed/
+
+├── notebooks/
+
+│   ├── day1\_validation.py
+
+│   ├── day3\_validation.py
+
+│   ├── day4\_cost\_inspection.py
+
+│   ├── day4\_validation.py
+
+│   ├── day5\_experiment\_analysis.py
+
+│   ├── day6\_dashboard\_validation.py
+
+│   ├── duplicate\_check.py
+
+│   ├── eda\_overview.py
+
+│   ├── final\_validation.py
+
+│   ├── orders\_inspection.py
+
+│   └── timestamp\_cleaning.py
+
+└── reports/
+
+&#x20;   ├── day1\_dataset\_understanding.md
+
+&#x20;   ├── day2\_data\_cleaning.md
+
+&#x20;   ├── day3\_business\_analysis.md
+
+&#x20;   ├── day4\_unit\_economics.md
+
+&#x20;   ├── day5\_experiment\_analysis.md
+
+&#x20;   ├── day6\_dashboard\_validation.md
+
+&#x20;   ├── final\_cfo\_recommendation.md
+
+&#x20;   └── final\_cfo\_recommendation.pdf
+
+```
+
+
+
+\## 8. How to Run the Project
+
+
+
+\### Prerequisites
+
+\- Python 3.10 or later
+
+\- pip package manager
+
+
+
+\### Install dependencies
+
+
+
+```bash
+
+pip install -r requirements.txt
+
+```
+
+
+
+\### Required datasets
+
+
+
+Place the required files in the `data/raw/` and `data/processed/` folders. The datasets are excluded from this public repository.
+
+
+
+\### Start the dashboard
+
+
+
+```bash
+
+python -m streamlit run app.py
+
+```
+
+
+
+\## 9. Project Reports
+
+
+
+Detailed analysis is available in the `reports/` folder:
+
+
+
+1\. Dataset Understanding
+
+2\. Data Cleaning
+
+3\. Business Analysis
+
+4\. Unit Economics
+
+5\. Experiment Analysis
+
+6\. Dashboard Validation
+
+7\. Final CFO Recommendation (Markdown)
+
+8\. Final CFO Recommendation (PDF)
+
+
+
+\## 10. Dashboard Validation
+
+
+
+The dashboard was independently validated using a separate Python script.
+
+
+
+\- Total checks: 26
+
+\- Passed: 26
+
+\- Failed: 0
+
+\- Final status: ALL CHECKS PASSED
+
+
+
+Validation covered data integrity, dashboard KPIs, Night costs, Day/Night reconciliation, and Hyderabad Night filters.
+
+
+
+\## 11. Final Business Recommendation
+
+
+
+Night Owl attracts customer demand, but its current unit economics are not sustainable across all cities.
+
+
+
+Recommended actions:
+
+
+
+1\. Investigate high Night operating costs, especially in Hyderabad and Gurugram.
+
+2\. Improve Night-time contribution margin.
+
+3\. Monitor refund rates and customer experience.
+
+4\. Avoid broad Free Delivery incentives under the current cost structure.
+
+5\. Continue monitoring city-level performance through the dashboard.
+
+
+
+The business should prioritize profitable growth rather than focusing only on order volume.
+
+
+
+\## 12. Disclaimer
+
+
+
+This project is an analytical case study based on the supplied project dataset and stated business cost assumptions. Findings and recommendations apply to the analyzed period and assumptions.
+
