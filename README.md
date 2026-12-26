@@ -152,6 +152,9 @@ Key results:
 
 - Average contribution margin per customer decreased by approximately **₹19.17** in the treatment group compared with the control group.
 
+- Welch's t-test p-value: 1.66 × 10⁻¹⁰.
+
+- 95% bootstrap confidence interval for frequency lift: 6.66% to 12.59%.
 
 
 **Business Recommendation:** Avoid a broad Free Delivery rollout under the current cost structure. Increased order frequency does not necessarily mean increased profitability.
@@ -202,6 +205,9 @@ Contribution Margin = Net Revenue − Rider Cost − Packaging Cost − Store Co
 
 The project includes an interactive dashboard developed using Streamlit.
 
+### Live Dashboard
+
+[Open Zippto Business Dashboard](https://zippto-night-owl-analytics-epcwtaecep6zvbgxtei6b6.streamlit.app/)
 
 
 ### Dashboard Features
@@ -271,80 +277,42 @@ The project includes an interactive dashboard developed using Streamlit.
 | GitHub | Project hosting and portfolio presentation |
 
 
-
 ## 7. Project Structure
 
-
-
 ```text
-
-Zippto
-
-
-
-```text
-
 Zippto_Analysis/
-
 ├── app.py
-
 ├── create_cfo_pdf.py
-
 ├── README.md
-
 ├── requirements.txt
-
 ├── .gitignore
-
 ├── data/
-
 │   ├── raw/
-
 │   └── processed/
-
 ├── notebooks/
-
 │   ├── day1_validation.py
-
 │   ├── day3_validation.py
-
 │   ├── day4_cost_inspection.py
-
 │   ├── day4_validation.py
-
 │   ├── day5_experiment_analysis.py
-
 │   ├── day6_dashboard_validation.py
-
 │   ├── duplicate_check.py
-
 │   ├── eda_overview.py
-
 │   ├── final_validation.py
-
 │   ├── orders_inspection.py
-
 │   └── timestamp_cleaning.py
-
 └── reports/
-
-&#x20;   ├── day1_dataset_understanding.md
-
-&#x20;   ├── day2_data_cleaning.md
-
-&#x20;   ├── day3_business_analysis.md
-
-&#x20;   ├── day4_unit_economics.md
-
-&#x20;   ├── day5_experiment_analysis.md
-
-&#x20;   ├── day6_dashboard_validation.md
-
-&#x20;   ├── final_cfo_recommendation.md
-
-&#x20;   └── final_cfo_recommendation.pdf
-
+    ├── day1_dataset_understanding.md
+    ├── day2_data_cleaning.md
+    ├── day3_business_analysis.md
+    ├── day4_unit_economics.md
+    ├── day5_experiment_analysis.md
+    ├── day6_dashboard_validation.md
+    ├── final_cfo_recommendation.md
+    └── final_cfo_recommendation.pdf
 ```
+
+
 
 
 
@@ -371,12 +339,11 @@ pip install -r requirements.txt
 ```
 
 
+### Dataset Loading
 
-### Required datasets
+The application automatically downloads the required project dataset and prepares the cleaned data when needed.
 
-
-
-Place the required files in the `data/raw/` and `data/processed/` folders. The datasets are excluded from this public repository.
+An internet connection is required for the initial dataset download. Raw datasets are excluded from this public repository.
 
 
 
@@ -414,7 +381,7 @@ Detailed analysis is available in the `reports/` folder:
 
 7. Final CFO Recommendation (Markdown)
 
-8. Final CFO Recommendation (PDF)
+8. [Download Final CFO Recommendation PDF](reports/final_cfo_recommendation.pdf)
 
 
 
