@@ -1,5 +1,10 @@
-﻿import streamlit as st
+﻿import runpy
+import streamlit as st
 import pandas as pd
+
+import os
+import zipfile
+import urllib.request
 
 st.set_page_config(
     page_title="Zippto Business Dashboard",
@@ -12,22 +17,63 @@ NIGHT_STORE_COST = 2300
 PACKAGING_COST = 7
 GROSS_MARGIN_RATE = 0.22
 
+DATA_URL = "https://d2ufls9ug2ki79.cloudfront.net/uploaded/1797833337810-zippto_night_owl_v1.1.zip"
+DATA_DIR = "data"
+
+DATA_URL = "https://d2ufls9ug2ki79.cloudfront.net/uploaded/1797833337810-zippto_night_owl_v1.1.zip"
+
+def download_data():
+    raw_dir = "data/raw"
+    processed_dir = "data/processed"
+
+    os.makedirs(raw_dir, exist_ok=True)
+    os.makedirs(processed_dir, exist_ok=True)
+
+    required_files = [
+        "orders.csv",
+        "experiment_assignment.csv",
+        "cost_rider_by_hour.csv",
+        "stores.csv",
+        "cost_sheet.json"
+    ]
+
+    if not all(
+        os.path.exists(os.path.join(raw_dir, f))
+        for f in required_files
+    ):
+        zip_path = "data/dataset.zip"
+        urllib.request.urlretrieve(DATA_URL, zip_path)
+
+        with zipfile.ZipFile(zip_path, "r") as zip_ref:
+            zip_ref.extractall(raw_dir)
+
+        os.remove(zip_path)
 
 @st.cache_data
 def load_data():
+
+    cleaned_file = "data/processed/cleaned_orders.csv"
+
+    if not os.path.exists(cleaned_file):
+        os.makedirs("data/processed", exist_ok=True)
+
+        runpy.run_path("notebooks/timestamp_cleaning.py")
+
     df = pd.read_csv(
-        "data/processed/cleaned_orders.csv",
+        cleaned_file,
         low_memory=False
     )
+
     exp = pd.read_csv("data/raw/experiment_assignment.csv")
     rider = pd.read_csv("data/raw/cost_rider_by_hour.csv")
     stores = pd.read_csv("data/raw/stores.csv")
-    costs = pd.read_json("data/raw/cost_sheet.json", typ="series")
+
     return df, exp, rider, stores
 
 
-df, experiment_df, rider_cost_df, stores_df = load_data()
+download_data()
 
+df, experiment_df, rider_cost_df, stores_df = load_data()
 orders = df[
     (df["status"] == "DELIVERED") &
     (~df["is_test"]) &
@@ -268,7 +314,7 @@ st.subheader("Data Validation")
 st.write("Missing rider costs:", int(orders["rider_cost_per_order"].isna().sum()))
 st.write("Missing experiment assignments:", int(orders["experiment_group"].isna().sum()))
 st.write("Orders in current filter:", total_orders)
-
+
 
 # ==========================================
 # 20. ORDER LEVEL DRILLDOWN
