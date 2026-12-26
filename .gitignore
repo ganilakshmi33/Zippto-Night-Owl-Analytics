@@ -1,0 +1,44 @@
+﻿# Dataset files - keep private
+data/raw/*
+data/processed/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Local dashboard backups
+app_backup_before_cm.py
+app_backup_current.py
+
+# Temporary learning and practice files
+notebooks/datetime_practice.py
+notebooks/timezone_test.py
+notebooks/day2_test.py
+notebooks/day
+
+# Old dashboard implementation
+data/app.py
