@@ -63,6 +63,7 @@ styles.add(ParagraphStyle(
 
 def clean_line(s):
     s = s.strip()
+    s = re.sub(r"\\(?=[\[\].])", "", s)
     s = s.replace("\\\\", "")
     s = re.sub(r"\\(?=[#*_`|>-])", "", s)
     s = re.sub(r"\\(?=[A-Za-z])", "", s)
